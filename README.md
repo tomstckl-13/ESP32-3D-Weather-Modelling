@@ -48,6 +48,26 @@ Eine kleine Wetteranzeige mit einem ESP32: Auf dem Display dreht sich ein 3D-Ava
 | `cloudy` | alles andere, auch Regen und Gewitter ab 5 °C | Schwarze Jeansjacke, kariertes Hemd, Jeans | Fotos von Jacke und Hemd |
 | `cold` | unter 5 °C oder Schnee | Schwarzer Steppmantel, braune Mütze, Handschuhe, Winterstiefel | nach Beschreibung |
 
+### Cloudy Weather
+
+<img width="170" height="255" alt="cloudy_avatar_only" src="https://github.com/user-attachments/assets/af757700-af49-43c3-861f-abf20dbfed50" />
+
+### Cold Weather
+
+<img width="170" height="255" alt="cold_avatar_only" src="https://github.com/user-attachments/assets/69900a5f-fa4b-4fb9-90b4-28bdf88c5bb0" />
+
+### Hot Weather
+
+<img width="170" height="255" alt="hot_avatar_only" src="https://github.com/user-attachments/assets/15d72d08-5d6f-4247-925c-bc46cbc64bcb" />
+
+### Sunny Weather
+
+<img width="170" height="255" alt="sunny_avatar_only" src="https://github.com/user-attachments/assets/430a3391-5551-4d7c-9314-5364727ba6df" />
+
+
+
+
+
 ## Hardware
 
 | Teil | Angabe |

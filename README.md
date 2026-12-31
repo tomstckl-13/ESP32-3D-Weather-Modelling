@@ -1,3 +1,15 @@
+
+
+
+
+https://github.com/user-attachments/assets/cd494532-50a4-4f46-b534-e8c2dd549d30
+
+
+
+
+
+
+
 # WeatherAvatar
 
 Eine kleine Wetteranzeige mit einem ESP32: Auf dem Display dreht sich ein 3D-Avatar von mir im Pixel-Stil, der immer passend zum aktuellen Wetter angezogen ist. Darüber stehen Temperatur, Wetterlage, Regen und Wind.

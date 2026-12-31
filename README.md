@@ -252,9 +252,6 @@ Die neue Datei gehört in `WeatherAvatar/src/`. Ein zusätzliches Outfit muss au
 - Der Sketch lässt sich ohne Codefehler übersetzen.
 - Anzeige, Outfitwahl und Animation wurden mit einem simulierten Display getestet.
 
-**Noch offen**
-- [ ] Display-Pins und Animation auf dem echten Board bestätigen
-
 **Mögliche Erweiterungen**
 - [ ] Eigenes Regenoutfit
 - [ ] Uhrzeit oder Vorhersage anzeigen

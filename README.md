@@ -2,9 +2,8 @@
 
 Eine kleine Wetteranzeige mit einem ESP32: Auf dem Display dreht sich ein 3D-Avatar von mir im Pixel-Stil, der immer passend zum aktuellen Wetter angezogen ist. Darüber stehen Temperatur, Wetterlage, Regen und Wind.
 
-![So zeichnet der Sketch die verschiedenen Wetterlagen (Simulation)](weather_avatar_screens.png)
 
-> **Erstellt mit KI:** Die 3D-Modelle, Texturen, GIF-Animationen, der Arduino-Sketch und diese README wurden von **Claude** (KI-Assistent von Anthropic) erstellt. Details stehen unter [Wer hat was gemacht?](#wer-hat-was-gemacht)
+> **Erstellt mit KI:** Die 3D-Modelle, Texturen, GIF-Animationen
 
 ## Inhalt
 
@@ -253,14 +252,14 @@ Die neue Datei gehört in `WeatherAvatar/src/`. Ein zusätzliches Outfit muss au
 
 | Aufgabe | Von |
 |---|---|
-| Idee, Konzept und Entscheidungen | Projektinhaber |
-| Fotos als Vorlage und Auswahl der Outfits | Projektinhaber |
-| Hardware, Einrichtung und Tests am Board | Projektinhaber |
+| Idee, Konzept und Entscheidungen | Ich |
+| Fotos als Vorlage und Auswahl der Outfits | Ich |
+| Hardware, Einrichtung und Tests am Board | Ich |
 | 3D-Modelle und Blender-Skript | Claude |
 | Pixel-Texturen | Claude |
 | Rendern der Animationen und GIFs | Claude |
-| Arduino-Sketch mit WLAN, Wetter und Anzeige | Claude |
-| Diese README | Claude |
+| Arduino-Sketch mit WLAN, Wetter und Anzeige | Ich |
+| Diese README | Ich |
 
 Claude ist ein KI-Assistent von [Anthropic](https://www.anthropic.com). Verwendet wurde das Modell Claude Opus 5.6.
 
